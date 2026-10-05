@@ -9,3 +9,6 @@
 
 # Files with no extensions (Unix executables)
 **/bin
+
+# Mac artifacts
+**/.DS_Store
